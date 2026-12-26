@@ -82,14 +82,15 @@ a{color:inherit}
 .player::before{content:"";display:block;padding-top:56.25%}
 .player video{object-fit:contain;object-position:top}
 .player video:fullscreen{object-position:center}
+.trailer{padding-block:24px}
+.trailer .wrap{max-width:min(1240px,max(560px,calc((100vh - 200px)*16/9)))}
 .note{margin:14px 0 0;color:var(--soft);font-size:15px}
 </style>
-<section class="trailer band" id="trailer">
+<section class="trailer band" id="trailer" aria-label="Trailer">
   <div class="wrap">
-    <h2>Watch the trailer</h2>
     <div class="player">
       <video controls playsinline preload="metadata" poster="poster.jpg?v=title">
-        <source src="trailer.mp4?v=harness" type="video/mp4">
+        <source src="trailer.mp4?v=clean" type="video/mp4">
         Your browser can't play this video.
       </video>
     </div>
