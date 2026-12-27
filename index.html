@@ -156,6 +156,30 @@ a{color:inherit}
 </section>
 
 <style>
+.fests{background:var(--navy);border-block:6px solid var(--red)}
+.fests h2{font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:0 0 24px;text-transform:uppercase}
+.fests ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+.fests a{display:block;height:100%;padding:16px 0;color:var(--white);text-decoration:none}
+.fests b{display:block;font-size:19px;line-height:1.25;margin-bottom:8px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--red)}
+.fests a:hover b{text-decoration-color:var(--white)}
+.fests a:focus-visible{outline:3px solid var(--white);outline-offset:4px}
+.fests span{display:block;font-size:16px}
+@media (max-width:980px){.fests ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fests ul{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="fests band" id="festivals">
+  <div class="wrap">
+    <h2>Submitted to these film festivals</h2>
+    <ul>
+      <li><a href="https://www.clevelandfilm.org/" target="_blank" rel="noopener"><b>Cleveland International Film Festival</b><span>Cleveland, Ohio</span><span>April 13–18, 2027</span></a></li>
+      <li><a href="https://columbusfilm.org/" target="_blank" rel="noopener"><b>Columbus International Film &amp; Animation Festival</b><span>Columbus, Ohio</span><span>April 24, 2027</span></a></li>
+      <li><a href="https://greatlakesfilmfest.com/" target="_blank" rel="noopener"><b>Great Lakes International Film Festival</b><span>Erie, Pennsylvania</span><span>September 23 – October 9, 2027</span></a></li>
+      <li><a href="https://www.chagrinfilmfest.org/" target="_blank" rel="noopener"><b>Chagrin Documentary Film Festival</b><span>Chagrin Falls, Ohio</span><span>October 5–10, 2027</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<style>
 .memory{text-align:left;background:var(--navy)}
 .memory p{margin:0;font-size:clamp(20px,2.4vw,26px);line-height:1.3;font-weight:700;max-width:40ch}
 .memory span{display:block;margin-top:8px;font-weight:400;font-size:16px;color:var(--soft)}
